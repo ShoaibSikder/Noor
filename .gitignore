@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.vercel/
+*.pem
+*.key
+client_secret*.json
+/tmp*/
+*.log
+.DS_Store
